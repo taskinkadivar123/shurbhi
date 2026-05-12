@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surabhi Beauty Salon | Reveal Your True Beauty</title>
+    <meta name="description"
+        content="Surabhi Beauty Salon offers premium hair, skin, and makeup services. Book your luxury beauty experience today.">
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Swiper.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="Surabhi Beauty Salon Logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="appointment.html">Appointment</a></li>
+            </ul>
+            <div class="nav-btns">
+                <i class="fas fa-moon theme-toggle" id="theme-toggle"></i>
+                <i class="fas fa-bars mobile-menu-btn"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="floating-elements">
+            <div class="float-item" style="width: 100px; height: 100px; top: 10%; left: 5%;"></div>
+            <div class="float-item" style="width: 150px; height: 150px; bottom: 20%; right: 10%;"></div>
+            <div class="float-item" style="width: 80px; height: 80px; top: 50%; left: 80%;"></div>
+        </div>
+        <div class="hero-content" data-aos="zoom-in"
+            style="background: rgba(0, 0, 0, 0.45); border-radius: 30px; padding: 40px; max-width: 650px;">
+            <h1 data-aos="fade-up" data-aos-delay="200" style="font-size: 3.5rem; margin-bottom: 15px;"><span
+                    class="text-gradient">Elevate Your</span><br>Natural Beauty</h1>
+            <p data-aos="fade-up" data-aos-delay="400"
+                style="font-size: 1.1rem; margin-bottom: 30px; letter-spacing: 2px;">A sanctuary of luxury, elegance,
+                and <br><span class="text-gradient" style="font-weight: 700; letter-spacing: 1px;">unparalleled
+                    expertise.</span></p>
+            <div class="hero-btns" data-aos="fade-up" data-aos-delay="600">
+                <a href="appointment.html" class="btn btn-primary"
+                    style="padding: 12px 30px; font-size: 0.8rem;">Experience Luxury Now</a>
+                <a href="services.html" class="btn btn-outline"
+                    style="color: white; border-color: white; padding: 12px 30px; font-size: 0.8rem;">Discover art
+                    now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Cards Section -->
+    <section class="services-preview section-padding" style="background: var(--cream-white); position: relative;">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <p style="letter-spacing: 5px;">Couture Care</p>
+                <h2 style="font-size: 4.5rem;"><span class="text-gradient">Signature</span> Artistry</h2>
+            </div>
+            <div class="services-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                <!-- Hair Care -->
+                <div class="glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div style="font-size: 3rem; color: var(--gold-primary); margin-bottom: 20px;"><i
+                            class="fas fa-scissors"></i></div>
+                    <h3>Hair Care</h3>
+                    <p>Expert cutting, styling, and luxurious treatments for vibrant, healthy hair.</p>
+                </div>
+                <!-- Skin Care -->
+                <div class="glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div style="font-size: 3rem; color: var(--gold-primary); margin-bottom: 20px;"><i
+                            class="fas fa-spa"></i></div>
+                    <h3>Skin Care</h3>
+                    <p>Revitalizing facials and treatments that leave your skin glowing and refreshed.</p>
+                </div>
+                <!-- Makeup -->
+                <div class="glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div style="font-size: 3rem; color: var(--gold-primary); margin-bottom: 20px;"><i
+                            class="fas fa-magic"></i></div>
+                    <h3>Makeup</h3>
+                    <p>Professional makeup for every occasion, from bridal to party looks.</p>
+                </div>
+                <!-- Nail Care -->
+                <div class="glass-card" data-aos="fade-up" data-aos-delay="400">
+                    <div style="font-size: 3rem; color: var(--gold-primary); margin-bottom: 20px;"><i
+                            class="fas fa-hand-sparkles"></i></div>
+                    <h3>Nail Care</h3>
+                    <p>Elegant nail art and extensions to complete your perfect look.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Gallery Preview Section -->
+    <section class="gallery-preview section-padding"
+        style="background: var(--pink-gradient); position: relative; overflow: hidden;">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <p style="letter-spacing: 5px;">The Aesthetic</p>
+                <h2 style="font-size: 4.5rem;"><span class="text-gradient">Visual</span> Masterpieces</h2>
+            </div>
+            <div class="masonry-grid" style="columns: 3; column-gap: 20px;">
+                <div style="margin-bottom: 20px; border-radius: 15px; overflow: hidden;" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=800"
+                        alt="Salon interior">
+                </div>
+                <div style="margin-bottom: 20px; border-radius: 15px; overflow: hidden;" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=800"
+                        alt="Makeup artist at work">
+                </div>
+                <div style="margin-bottom: 20px; border-radius: 15px; overflow: hidden;" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&q=80&w=800"
+                        alt="Hair styling">
+                </div>
+                <div style="margin-bottom: 20px; border-radius: 15px; overflow: hidden;" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&q=80&w=800"
+                        alt="Nail art">
+                </div>
+                <div style="margin-bottom: 20px; border-radius: 15px; overflow: hidden;" data-aos="zoom-in">
+                    <img src="images/gallery/surbhi2.jpg" alt="Facial treatment">
+                </div>
+                <div style="margin-bottom: 20px; border-radius: 15px; overflow: hidden;" data-aos="zoom-in">
+                    <img src="images/gallery/surbi1.jpg" alt="Facial treatment">
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="gallery.html" class="btn btn-primary">View All Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team section-padding">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <p style="letter-spacing: 5px;">The Elite Team</p>
+                <h2 style="font-size: 4.5rem;"><span class="text-gradient">Master</span> Artisans</h2>
+            </div>
+            <div class="team-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+                <!-- Member 1 -->
+                <div class="glass-card" style="padding: 0; overflow: hidden; text-align: center;" data-aos="flip-left">
+                    <img src="images/gallery/surbhi.jpg" alt="Hair Expert"
+                        style="width: 100%; height: 350px; object-fit: cover;">
+                    <div style="padding: 30px;">
+                        <h3>Surbhi Sharma</h3>
+                        <p style="color: var(--gold-primary); font-weight: 600; margin-bottom: 10px;">Hair Expert</p>
+                        <p>10+ Years Experience</p>
+                        <div class="social-icons"
+                            style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Member 2 -->
+                <div class="glass-card" style="padding: 0; overflow: hidden; text-align: center;" data-aos="flip-left"
+                    data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&q=80&w=800"
+                        alt="Makeup Artist" style="width: 100%; height: 350px; object-fit: cover;">
+                    <div style="padding: 30px;">
+                        <h3>Ananya Singh</h3>
+                        <p style="color: var(--gold-primary); font-weight: 600; margin-bottom: 10px;">Makeup Artist</p>
+                        <p>8+ Years Experience</p>
+                        <div class="social-icons"
+                            style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Member 3 -->
+                <div class="glass-card" style="padding: 0; overflow: hidden; text-align: center;" data-aos="flip-left"
+                    data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=800"
+                        alt="Skin Specialist" style="width: 100%; height: 350px; object-fit: cover;">
+                    <div style="padding: 30px;">
+                        <h3>Priya Patel</h3>
+                        <p style="color: var(--gold-primary); font-weight: 600; margin-bottom: 10px;">Skin Specialist
+                        </p>
+                        <p>12+ Years Experience</p>
+                        <div class="social-icons"
+                            style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Quote Section -->
+    <section class="quote-section section-padding"
+        style="background: var(--pink-gradient); text-align: center; border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border); position: relative;">
+        <div class="container" data-aos="fade-up">
+            <i class="fas fa-quote-left"
+                style="font-size: 2.5rem; color: var(--gold-primary); margin-bottom: 25px; opacity: 0.5;"></i>
+            <h2
+                style="font-size: 2.5rem; margin-bottom: 15px; font-style: italic; max-width: 900px; margin-left: auto; margin-right: auto; line-height: 1.3; color: var(--dark-elegant); font-weight: 400;">
+                "Beauty begins the moment <br><span class="text-gradient"
+                    style="font-weight: 700; font-style: normal;">you decide to care for yourself.</span>"</h2>
+            <p
+                style="font-family: var(--font-accent); text-transform: uppercase; letter-spacing: 6px; font-size: 0.9rem; color: var(--gold-primary); margin-top: 15px; font-weight: 500;">
+                — The Art of Self-Elegance —</p>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" style="background: var(--cream-white); padding: 100px 0;">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up" style="margin-bottom: 60px;">
+                <p style="letter-spacing: 5px; color: var(--gold-primary);">Real Stories</p>
+                <h2 style="font-size: 3.5rem; margin-top: 10px;"><span class="text-gradient">Client</span> Chronicles
+                </h2>
+            </div>
+            <div class="swiper testimonial-swiper" data-aos="fade-up" style="padding: 20px 40px;">
+                <div class="swiper-wrapper">
+                    <!-- Review 1 -->
+                    <div class="swiper-slide">
+                        <div class="glass-card" style="height: 100%; padding: 40px;">
+                            <div style="display: flex; gap: 15px; align-items: center; margin-bottom: 25px;">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=100"
+                                    alt="Client" style="width: 60px; height: 60px; border-radius: 50%;">
+                                <div>
+                                    <h4 style="margin-bottom: 5px;">Neha Kapoor</h4>
+                                    <div style="color: #ffc107;"><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <p style="line-height: 1.8;">"The best salon experience I've ever had! The staff is so
+                                professional and the
+                                environment is truly luxury."</p>
+                        </div>
+                    </div>
+                    <!-- Review 2 -->
+                    <div class="swiper-slide">
+                        <div class="glass-card" style="height: 100%; padding: 40px;">
+                            <div style="display: flex; gap: 15px; align-items: center; margin-bottom: 25px;">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100"
+                                    alt="Client" style="width: 60px; height: 60px; border-radius: 50%;">
+                                <div>
+                                    <h4 style="margin-bottom: 5px;">Rohan Mehra</h4>
+                                    <div style="color: #ffc107;"><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                                </div>
+                            </div>
+                            <p style="line-height: 1.8;">"Got a haircut and spa treatment here. Highly recommended for
+                                their expertise in hair
+                                care."</p>
+                        </div>
+                    </div>
+                    <!-- Review 3 -->
+                    <div class="swiper-slide">
+                        <div class="glass-card" style="height: 100%; padding: 40px;">
+                            <div style="display: flex; gap: 15px; align-items: center; margin-bottom: 25px;">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=100"
+                                    alt="Client" style="width: 60px; height: 60px; border-radius: 50%;">
+                                <div>
+                                    <h4 style="margin-bottom: 5px;">Sonia Gupta</h4>
+                                    <div style="color: #ffc107;"><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <p style="line-height: 1.8;">"My bridal makeup was exactly how I imagined. Surbhi and her
+                                team are absolute magic
+                                workers!"</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Navigation Arrows -->
+                <div class="swiper-button-next luxury-arrow"></div>
+                <div class="swiper-button-prev luxury-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section section-padding bg-cream">
+        <div class="container">
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 50px; text-align: center;">
+                <div class="stat-item" data-aos="fade-up">
+                    <i class="fas fa-heart"></i>
+                    <h2 class="counter" data-target="5000" style="font-size: 3.5rem; color: var(--gold-primary);">0</h2>
+                    <p style="font-weight: 600;">Happy Clients</p>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-spa"></i>
+                    <h2 class="counter" data-target="50" style="font-size: 3.5rem; color: var(--gold-primary);">0</h2>
+                    <p style="font-weight: 600;">Services Offered</p>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-award"></i>
+                    <h2 class="counter" data-target="15" style="font-size: 3.5rem; color: var(--gold-primary);">0</h2>
+                    <p style="font-weight: 600;">Years Experience</p>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-users"></i>
+                    <h2 class="counter" data-target="12">0</h2>
+                    <p style="font-weight: 600;">Expert Stylists</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container"
+            style="display: grid; grid-template-columns: 1.5fr 1fr 1.5fr; gap: 60px; text-align: left;">
+            <!-- Column 1: Logo & About -->
+            <div class="footer-column">
+                <!-- <div class="footer-logo" style="margin-bottom: 25px;">
+                    <img src="images/hero-bg.png" alt="Surabhi Beauty Salon" style="height: 90px;">
+                </div> -->
+                <img src="images/logo.png" alt="Surabhi Beauty Salon" style="height: 90px;"><br>
+                <p style="font-size: 0.95rem; line-height: 1.8; margin-bottom: 25px; opacity: 0.9;">Surabhi Beauty Salon
+                    is your premium sanctuary for ultimate beauty and relaxation. We specialize in bespoke hair, skin,
+                    and makeup services that celebrate your unique elegance.</p>
+                <div class="footer-socials" style="display: flex; gap: 15px; justify-content: flex-start;">
+                    <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://goo.gl/maps/placeholder" target="_blank" title="Location"><i
+                            class="fas fa-map-marker-alt"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-column" style="padding-left: 40px;">
+                <h4 style="color: var(--gold-primary); margin-bottom: 25px; font-size: 1.2rem;">Quick Links</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 15px;"><a href="index.html">Home</a></li>
+                    <li style="margin-bottom: 15px;"><a href="about.html">About Us</a></li>
+                    <li style="margin-bottom: 15px;"><a href="services.html">Services</a></li>
+                    <li style="margin-bottom: 15px;"><a href="gallery.html">Gallery</a></li>
+                    <li style="margin-bottom: 15px;"><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Contact & Hours -->
+            <div class="footer-column">
+                <h4 style="color: var(--gold-primary); margin-bottom: 25px; font-size: 1.2rem;">Contact Us</h4>
+                <p style="margin-bottom: 15px;"><i class="fas fa-phone-alt"
+                        style="color: var(--gold-primary); margin-right: 12px;"></i> +91 98765 43210</p>
+                <p style="margin-bottom: 15px;"><i class="fas fa-envelope"
+                        style="color: var(--gold-primary); margin-right: 12px;"></i> info@surabhisalon.com</p>
+                <p style="margin-bottom: 30px;"><i class="fas fa-map-marker-alt"
+                        style="color: var(--gold-primary); margin-right: 12px;"></i> 123 Luxury Lane, Delhi, India</p>
+
+                <h4 style="color: var(--gold-primary); margin-bottom: 20px; font-size: 1.2rem;">Opening Hours</h4>
+                <p style="margin-bottom: 10px;">Mon - Sat: 10:00 AM - 08:00 PM</p>
+                <p>Sunday: 11:00 AM - 06:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom container"
+            style="margin-top: 60px; padding-top: 25px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center;">
+            <p>&copy; 2026 Surabhi Beauty Salon. All rights reserved. | Designed with Luxury</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

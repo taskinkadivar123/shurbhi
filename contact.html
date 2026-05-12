@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Surabhi Beauty Salon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 50px;
+        }
+
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .info-card {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+            align-items: center;
+        }
+
+        .info-card i {
+            width: 60px;
+            height: 60px;
+            background: var(--gold-gradient);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid var(--glass-border);
+            border-radius: 10px;
+            background: var(--glass-bg);
+            color: var(--dark-elegant);
+            font-family: inherit;
+            transition: var(--transition);
+            position: relative;
+            z-index: 10;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--gold-primary);
+            outline: none;
+            background: var(--white);
+            box-shadow: 0 0 15px rgba(212, 163, 115, 0.2);
+        }
+
+        .glass-card {
+            transition: var(--transition);
+            border: 1px solid var(--glass-border);
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-premium);
+            border-color: var(--gold-primary);
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 40px;
+            left: 40px;
+            width: 60px;
+            height: 60px;
+            background: #25d366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar sticky">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="Surabhi Beauty Salon Logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="appointment.html">Appointment</a></li>
+            </ul>
+            <div class="nav-btns">
+                <i class="fas fa-moon theme-toggle" id="theme-toggle"></i>
+                <i class="fas fa-bars mobile-menu-btn"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <section class="inner-banner"
+        style="height: 40vh; background: linear-gradient(rgba(62, 39, 35, 0.6), rgba(62, 39, 35, 0.6)), url('https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&q=80&w=1600'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; color: white;">
+        <div class="container" data-aos="zoom-in">
+            <h1 style="font-size: 4rem; color: white;">Contact Us</h1>
+            <p style="font-family: var(--font-accent); text-transform: uppercase; letter-spacing: 2px;">We'd Love to
+                Hear From You</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="section-title" style="text-align: left; margin-bottom: 40px;">
+                        <p>Reach Out</p>
+                        <h2 style="font-size: 2.5rem;">Get in Touch</h2>
+                    </div>
+
+                    <div class="info-card glass-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone Number</h4>
+                            <p>+91 98765 43210</p>
+                            <p>+91 11 2345 6789</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card glass-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Address</h4>
+                            <p>info@surabhisalon.com</p>
+                            <p>support@surabhisalon.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card glass-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>123 Luxury Lane, Model Town,</p>
+                            <p>Delhi, India - 110009</p>
+                        </div>
+                    </div>
+
+                    <!-- <div style="margin-top: 50px;">
+                        <h4
+                            style="color: var(--gold-primary); letter-spacing: 2px; text-transform: uppercase; font-size: 0.9rem; margin-bottom: 20px;">
+                            Connect With Us</h4>
+                        <div class="footer-socials"
+                            style="display: flex; gap: 15px; justify-content: flex-start; margin-top: 0;">
+                            <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://goo.gl/maps/placeholder" target="_blank" title="Location"><i
+                                    class="fas fa-map-marker-alt"></i></a>
+                        </div>
+                    </div> -->
+                </div>
+
+                <div class="contact-form-container" data-aos="fade-left">
+                    <div class="glass-card">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label>Full Name</label>
+                                <input type="text" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" placeholder="Enter your phone number" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Your Message</label>
+                                <textarea rows="5" placeholder="How can we help you?" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section" style="height: 450px; width: 100%;" data-aos="fade-up">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111989.31313237651!2d77.11319035!3d28.53528585!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d0473091929ad%3A0x577292311ad7883!2sNew%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1684342000000!5m2!1sen!2sin"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container"
+            style="display: grid; grid-template-columns: 1.5fr 1fr 1.5fr; gap: 60px; text-align: left;">
+            <!-- Column 1: Logo & About -->
+            <div class="footer-column">
+                <!-- <div class="footer-logo" style="margin-bottom: 25px;">
+                    <img src="images/logo.png" alt="Surabhi Beauty Salon" style="filter: brightness(0) invert(1); height: 90px; display: block;">
+                </div> -->
+                <img src="images/logo.png" alt="Surabhi Beauty Salon" style="height: 90px;"><br>
+                <p style="font-size: 0.95rem; line-height: 1.8; margin-bottom: 25px; opacity: 0.9;">Surabhi Beauty Salon
+                    is your premium sanctuary for ultimate beauty and relaxation. We specialize in bespoke hair, skin,
+                    and makeup services that celebrate your unique elegance.</p>
+                <div class="footer-socials" style="display: flex; gap: 15px; justify-content: flex-start;">
+                    <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://goo.gl/maps/placeholder" target="_blank" title="Location"><i
+                            class="fas fa-map-marker-alt"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-column" style="padding-left: 40px;">
+                <h4 style="color: var(--gold-primary); margin-bottom: 25px; font-size: 1.2rem;">Quick Links</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 15px;"><a href="index.html">Home</a></li>
+                    <li style="margin-bottom: 15px;"><a href="about.html">About Us</a></li>
+                    <li style="margin-bottom: 15px;"><a href="services.html">Services</a></li>
+                    <li style="margin-bottom: 15px;"><a href="gallery.html">Gallery</a></li>
+                    <li style="margin-bottom: 15px;"><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Contact & Hours -->
+            <div class="footer-column">
+                <h4 style="color: var(--gold-primary); margin-bottom: 25px; font-size: 1.2rem;">Contact Us</h4>
+                <p style="margin-bottom: 15px;"><i class="fas fa-phone-alt"
+                        style="color: var(--gold-primary); margin-right: 12px;"></i> +91 98765 43210</p>
+                <p style="margin-bottom: 15px;"><i class="fas fa-envelope"
+                        style="color: var(--gold-primary); margin-right: 12px;"></i> info@surabhisalon.com</p>
+                <p style="margin-bottom: 30px;"><i class="fas fa-map-marker-alt"
+                        style="color: var(--gold-primary); margin-right: 12px;"></i> 123 Luxury Lane, Delhi, India</p>
+
+                <h4 style="color: var(--gold-primary); margin-bottom: 20px; font-size: 1.2rem;">Opening Hours</h4>
+                <p style="margin-bottom: 10px;">Mon - Sat: 10:00 AM - 08:00 PM</p>
+                <p>Sunday: 11:00 AM - 06:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom container"
+            style="margin-top: 60px; padding-top: 25px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center;">
+            <p>&copy; 2026 Surabhi Beauty Salon. All rights reserved. | Designed with Luxury</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
